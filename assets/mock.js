@@ -1,4 +1,4 @@
-/* IELTS 11 | MOCK TEST 2: test mode.
+/* MOCK TEST 2: test mode.
  * Home page: name gate. Test pages: Listening (audio plays once, no pause) and Reading (60-minute timer).
  * The answer key is not on this site: the answers are sent to the portal, which marks them.
  * Leaving the page (other tab, window or app) is counted; the third time submits the test automatically. */
