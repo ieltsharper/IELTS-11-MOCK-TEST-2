@@ -546,3 +546,10 @@
     }
   }
 })();
+
+// Gap fills with a word box: drag and drop (shared by all the sites).
+if (typeof document !== "undefined" && document.head) {
+  const dragScript = document.createElement("script");
+  dragScript.src = "https://ieltsharper.github.io/portal/ih-drag.js";
+  document.head.appendChild(dragScript);
+}
